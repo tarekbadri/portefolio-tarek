@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarek BADRI - Portfolio BTS SIO SISR</title>
+    <meta name="description" content="Portfolio de Tarek BADRI, etudiant en BTS SIO option SISR. Infrastructures reseaux, systemes et cyberscurite.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== Navigation ==================== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#accueil" class="nav-brand">Tarek BADRI</a>
+            <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div id="nav-links" class="nav-links">
+                <a href="#accueil" class="nav-link active">Accueil</a>
+                <a href="#parcours" class="nav-link">Parcours</a>
+                <a href="#projets" class="nav-link">Projets</a>
+                <a href="#infrastructure" class="nav-link">Infrastructure</a>
+                <a href="#veille" class="nav-link">Veille Techno</a>
+                <a href="#competences" class="nav-link">Competences</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== Accueil ==================== -->
+    <section id="accueil" class="hero">
+        <div class="hero-bg-blob hero-bg-blob--blue animate-pulse-glow"></div>
+        <div class="hero-bg-blob hero-bg-blob--cyan animate-pulse-glow"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Tarek BADRI</h1>
+            <p class="hero-subtitle">Etudiant BTS SIO option SISR</p>
+            <p class="hero-description">
+                Passionne par les infrastructures reseaux, l'administration systemes et la cybersecurite.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Me contacter</a>
+                <a href="#projets" class="btn btn-outline">Voir mes projets</a>
+            </div>
+            <div class="scroll-indicator">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Parcours ==================== -->
+    <section id="parcours">
+        <div class="section-container">
+            <h2 class="section-title">Parcours</h2>
+            <div class="timeline">
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot timeline-dot--blue"></div>
+                    <div class="timeline-card timeline-card--blue">
+                        <p class="timeline-date">2024 - 2026 (en cours)</p>
+                        <h3 class="timeline-title">BTS SIO option SISR</h3>
+                        <p class="timeline-location">Lycee Jacques Brel - Venissieux</p>
+                        <p class="timeline-description">
+                            Services Informatiques aux Organisations, specialite Solutions d'Infrastructure, Systemes et Reseaux. Administration systemes, virtualisation, reseaux et cybersecurite.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot timeline-dot--cyan"></div>
+                    <div class="timeline-card timeline-card--cyan">
+                        <p class="timeline-date">2021 - 2023</p>
+                        <h3 class="timeline-title">BTS Electrotechnique</h3>
+                        <p class="timeline-location">Lycee Marcel Sembat - Venissieux</p>
+                        <p class="timeline-description">
+                            Formation en electrotechnique, acquisition de competences en systemes electriques et automatismes industriels.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot timeline-dot--purple"></div>
+                    <div class="timeline-card timeline-card--purple">
+                        <p class="timeline-date">En preparation</p>
+                        <h3 class="timeline-title">Certifications visees</h3>
+                        <p class="timeline-description">
+                            Microsoft Azure Fundamentals &bull; Cisco CCNA (en preparation)
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Projets ==================== -->
+    <section id="projets">
+        <div class="section-container">
+            <h2 class="section-title">Projets</h2>
+            <div class="projects-grid">
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Base de donnees GSB Frais</h3>
+                        <span class="project-status project-status--progress">En cours</span>
+                    </div>
+                    <p class="project-description">
+                        Mise en place d'une base de donnees pour le site GSB Frais, integree dans l'infrastructure reseau virtualisee sous Proxmox.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">Proxmox</span>
+                        <span class="tag">Serveur LAMP</span>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Infrastructure Active Directory</h3>
+                        <span class="project-status project-status--done">Termine</span>
+                    </div>
+                    <p class="project-description">
+                        Deploiement d'un domaine Active Directory avec gestion des GPO, DNS, DHCP et comptes utilisateurs sur Windows Server.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Windows Server</span>
+                        <span class="tag">Active Directory</span>
+                        <span class="tag">GPO</span>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Configuration reseau VLAN</h3>
+                        <span class="project-status project-status--done">Termine</span>
+                    </div>
+                    <p class="project-description">
+                        Segmentation reseau par VLAN, configuration du routage inter-VLAN et mise en place de regles de pare-feu.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">VLAN</span>
+                        <span class="tag">Routage</span>
+                        <span class="tag">Firewall</span>
+                        <span class="tag">Cisco</span>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Virtualisation Proxmox</h3>
+                        <span class="project-status project-status--done">Termine</span>
+                    </div>
+                    <p class="project-description">
+                        Mise en place d'un environnement de virtualisation complet avec Proxmox VE pour heberger des machines virtuelles et conteneurs.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Proxmox</span>
+                        <span class="tag">KVM</span>
+                        <span class="tag">LXC</span>
+                        <span class="tag">Linux</span>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Supervision avec Zabbix</h3>
+                        <span class="project-status project-status--progress">En cours</span>
+                    </div>
+                    <p class="project-description">
+                        Deploiement d'une solution de supervision reseau avec Zabbix pour monitorer les equipements et services de l'infrastructure.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Zabbix</span>
+                        <span class="tag">SNMP</span>
+                        <span class="tag">Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll">
+                    <div class="project-header">
+                        <h3 class="project-title">Serveur VPN</h3>
+                        <span class="project-status project-status--done">Termine</span>
+                    </div>
+                    <p class="project-description">
+                        Configuration d'un serveur VPN pour permettre l'acces securise a distance aux ressources de l'infrastructure.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">OpenVPN</span>
+                        <span class="tag">Securite</span>
+                        <span class="tag">Linux</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Infrastructure ==================== -->
+    <section id="infrastructure">
+        <div class="section-container">
+            <h2 class="section-title">Infrastructure</h2>
+
+            <div class="infra-grid">
+
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon infra-icon--blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2"></rect>
+                            <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+                            <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                            <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="infra-card-title">Administration Systemes</h3>
+                    <p class="infra-card-text">
+                        Installation, configuration et maintenance de serveurs Windows Server et Linux. Gestion d'Active Directory, GPO, DNS et DHCP.
+                    </p>
+                    <div class="infra-tech-list">
+                        <span class="tag">Windows Server</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">Active Directory</span>
+                        <span class="tag">PowerShell</span>
+                        <span class="tag">Bash</span>
+                    </div>
+                </div>
+
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon infra-icon--green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+                            <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+                            <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+                            <path d="M12 8v5"></path>
+                            <path d="M12 13l-5 5"></path>
+                            <path d="M12 13l5 5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="infra-card-title">Reseaux &amp; Telecommunications</h3>
+                    <p class="infra-card-text">
+                        Configuration de reseaux TCP/IP, VLAN, routage, switching. Mise en place de pare-feux et de solutions VPN pour securiser les echanges.
+                    </p>
+                    <div class="infra-tech-list">
+                        <span class="tag">TCP/IP</span>
+                        <span class="tag">VLAN</span>
+                        <span class="tag">Routage</span>
+                        <span class="tag">Firewall</span>
+                        <span class="tag">VPN</span>
+                    </div>
+                </div>
+
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon infra-icon--purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="infra-card-title">Virtualisation</h3>
+                    <p class="infra-card-text">
+                        Deploiement et gestion d'environnements virtualises avec Proxmox VE, VMware et Docker. Creation de machines virtuelles et conteneurs.
+                    </p>
+                    <div class="infra-tech-list">
+                        <span class="tag">Proxmox</span>
+                        <span class="tag">VMware</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">KVM</span>
+                        <span class="tag">LXC</span>
+                    </div>
+                </div>
+
+                <div class="infra-card animate-on-scroll">
+                    <div class="infra-icon infra-icon--orange">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="infra-card-title">Securite</h3>
+                    <p class="infra-card-text">
+                        Mise en oeuvre de politiques de securite, gestion des droits d'acces, configuration de pare-feux et sensibilisation aux bonnes pratiques.
+                    </p>
+                    <div class="infra-tech-list">
+                        <span class="tag">Pare-feu</span>
+                        <span class="tag">GPO</span>
+                        <span class="tag">VPN</span>
+                        <span class="tag">Sauvegarde</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Veille Technologique ==================== -->
+    <section id="veille">
+        <div class="section-container">
+            <h2 class="section-title">Veille Technologique</h2>
+
+            <p class="veille-intro">
+                La veille technologique est essentielle en informatique pour rester informe des evolutions du secteur.
+                Je m'interesse particulierement aux domaines de la cybersecurite, du cloud computing et des nouvelles tendances en infrastructure.
+            </p>
+
+            <div class="veille-grid">
+
+                <div class="veille-card animate-on-scroll">
+                    <div class="veille-card-icon">&#128274;</div>
+                    <h3 class="veille-card-title">Cybersecurite</h3>
+                    <p class="veille-card-text">
+                        Suivi des menaces emergentes, vulnerabilites recentes et bonnes pratiques de securisation des systemes d'information. Evolution des ransomwares et des techniques de defense.
+                    </p>
+                </div>
+
+                <div class="veille-card animate-on-scroll">
+                    <div class="veille-card-icon">&#9729;&#65039;</div>
+                    <h3 class="veille-card-title">Cloud Computing</h3>
+                    <p class="veille-card-text">
+                        Suivi des evolutions des plateformes cloud (Azure, AWS, GCP), des solutions d'infrastructure as code et des tendances de migration vers le cloud.
+                    </p>
+                </div>
+
+                <div class="veille-card animate-on-scroll">
+                    <div class="veille-card-icon">&#128300;</div>
+                    <h3 class="veille-card-title">Automatisation &amp; DevOps</h3>
+                    <p class="veille-card-text">
+                        Veille sur les outils d'automatisation (Ansible, Terraform), les pipelines CI/CD et les pratiques DevOps appliquees a l'infrastructure.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="veille-sources">
+                <h3 class="veille-sources-title">Mes sources de veille</h3>
+                <div class="source-list">
+                    <a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        CERT-FR (ANSSI)
+                    </a>
+                    <a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        Le Monde Informatique
+                    </a>
+                    <a href="https://www.it-connect.fr/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        IT-Connect
+                    </a>
+                    <a href="https://www.reddit.com/r/sysadmin/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        Reddit r/sysadmin
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        YouTube Tech
+                    </a>
+                    <a href="https://feedly.com/" target="_blank" rel="noopener noreferrer" class="source-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        Feedly (flux RSS)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Grille des Competences ==================== -->
+    <section id="competences">
+        <div class="section-container">
+            <h2 class="section-title">Grille des Competences</h2>
+
+            <div class="competences-table-wrapper animate-on-scroll">
+                <table class="competences-table">
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Competence</th>
+                            <th>Description</th>
+                            <th>Niveau</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="competence-code">B1.1</td>
+                            <td>Gerer le patrimoine informatique</td>
+                            <td>Recenser, identifier, inventorier et gerer les ressources du SI</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B1.2</td>
+                            <td>Repondre aux incidents</td>
+                            <td>Diagnostiquer et resoudre les incidents et les demandes d'assistance</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B1.3</td>
+                            <td>Developper la presence en ligne</td>
+                            <td>Participer a la mise en place et a l'evolution d'un site web</td>
+                            <td><span class="competence-badge competence-badge--progress">En cours</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B1.4</td>
+                            <td>Travailler en mode projet</td>
+                            <td>Planifier, suivre et rendre compte des activites de projet</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B1.5</td>
+                            <td>Mettre a disposition des utilisateurs un service informatique</td>
+                            <td>Deployer et configurer des services pour les utilisateurs</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B1.6</td>
+                            <td>Organiser son developpement professionnel</td>
+                            <td>Veille technologique, autoformation et capitalisation des competences</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B2.1</td>
+                            <td>Administrer les systemes et les reseaux</td>
+                            <td>Installer, configurer et maintenir des serveurs et des equipements reseaux</td>
+                            <td><span class="competence-badge competence-badge--acquired">Acquis</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B2.2</td>
+                            <td>Superviser le reseau</td>
+                            <td>Mettre en place une solution de supervision et reagir aux alertes</td>
+                            <td><span class="competence-badge competence-badge--progress">En cours</span></td>
+                        </tr>
+                        <tr>
+                            <td class="competence-code">B2.3</td>
+                            <td>Assurer la securite</td>
+                            <td>Securiser les equipements, les acces et les donnees du SI</td>
+                            <td><span class="competence-badge competence-badge--progress">En cours</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Contact ==================== -->
+    <section id="contact">
+        <div class="section-container">
+            <h2 class="section-title">Contact</h2>
+
+            <div class="contact-wrapper">
+                <p class="contact-intro">
+                    Interesse par mon profil ? N'hesitez pas a me contacter pour discuter d'opportunites de stage ou d'alternance !
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:tarek.badri69190@gmail.com" class="contact-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/tarek-badri-637733307/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                        LinkedIn
+                    </a>
+                </div>
+
+                <div class="contact-info">
+                    <h4>Coordonnees</h4>
+                    <div class="contact-info-items">
+                        <p class="contact-info-item"><strong>Email :</strong> tarek.badri69190@gmail.com</p>
+                        <p class="contact-info-item"><strong>Telephone :</strong> 07 60 13 05 90</p>
+                        <p class="contact-info-item"><strong>Localisation :</strong> Lyon, France</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="footer">
+        <p>&copy; 2025 Tarek BADRI - Portfolio BTS SIO SISR | Tous droits reserves</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
